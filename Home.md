@@ -4,9 +4,10 @@
 
 ### Segue os 3 modelos de graficos criados.
 - PieGraph
-- -
+- - ![](https://www.anychart.com/_design/img/upload/plugins/android/piechart.png)
 
 - BarGraph
-- -
+- - ![](https://www.anychart.com/_design/img/upload/plugins/android/barchart.png)
 
 - ColumnGraph
+- - ![](https://www.anychart.com/_design/img/upload/plugins/android/columnchart.png)
